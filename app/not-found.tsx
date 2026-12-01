@@ -14,7 +14,7 @@ export default function NotFound() {
       <h2 className="mt-4 font-heading text-2xl font-bold text-[var(--color-text-dark)] sm:text-4xl">{notFound.subtitle}</h2>
       <p className="mt-3 max-w-md font-ui text-base text-[var(--color-text)]">{notFound.description}</p>
       <Link href={notFound.buttonUrl} className={`mt-8 ${buttonClass} h-12 rounded-full px-6 font-bold`}>
-        {notFound.buttonLabel}
+        {notFound.buttonText}
       </Link>
     </section>
   );

@@ -77,7 +77,7 @@ export const CoursesSection = ({ data }: { data?: CoursesData }) => {
                     {course.title}
                   </span>
                   <span className="mt-1 block font-heading text-[0.9rem] font-medium leading-[1.35] sm:text-[1rem] lg:mt-[0.2rem] lg:whitespace-nowrap lg:text-[1.6rem] lg:leading-[2.13rem]">
-                    {course.description.split("\n").map((line) => (
+                    {course.text.split("\n").map((line) => (
                       <span key={line} className="block">
                         {line}
                       </span>

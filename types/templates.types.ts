@@ -19,7 +19,7 @@ export interface SiteMetadataData {
     title: string;
     subtitle: string;
     description: string;
-    buttonLabel: string;
+    buttonText: string;
     buttonUrl: string;
   };
 }
@@ -31,15 +31,15 @@ export interface LinkItem {
 }
 
 export interface ButtonData {
-  label: string;
+  text: string;
   url: string;
 }
 
 export interface ContactItem {
   id: string;
   icon: string;
-  label: string;
-  text: string;
+  title: string;
+  lines: string[];
   url: string;
 }
 
@@ -138,7 +138,7 @@ export interface AboutData {
 export interface CourseItem {
   id: string;
   title: string;
-  description: string;
+  text: string;
   image: string;
   imageAlt: string;
 }

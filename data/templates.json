@@ -18,7 +18,7 @@
         "title": "404",
         "subtitle": "Page Not Found",
         "description": "The page you are looking for does not exist or has been moved.",
-        "buttonLabel": "Back to Home",
+        "buttonText": "Back to Home",
         "buttonUrl": "/"
       }
     },
@@ -31,22 +31,28 @@
         {
           "id": "email",
           "icon": "LuMail",
-          "label": "Email",
-          "text": "info@xyz.com",
+          "title": "Email",
+          "lines": [
+            "info@xyz.com"
+          ],
           "url": "mailto:info@xyz.com"
         },
         {
           "id": "phone",
           "icon": "FaPhoneAlt",
-          "label": "Phone",
-          "text": "+1 000000000",
+          "title": "Phone",
+          "lines": [
+            "+1 000000000"
+          ],
           "url": "tel:+1000000000"
         },
         {
           "id": "address",
           "icon": "FaMapMarkerAlt",
-          "label": "Address",
-          "text": "123 Main St, New York, NY, USA",
+          "title": "Address",
+          "lines": [
+            "123 Main St, New York, NY, USA"
+          ],
           "url": "https://www.google.com/maps/search/?api=1&query=123+Main+St+New+York+NY+USA"
         }
       ]
@@ -169,11 +175,11 @@
               "mobileImageHeight": 576,
               "imageAlt": "Smiling student in a yellow sweater holding books on the EduRise campus",
               "primaryButton": {
-                "label": "Our Courses",
+                "text": "Our Courses",
                 "url": "#courses"
               },
               "secondaryButton": {
-                "label": "Contact Us",
+                "text": "Contact Us",
                 "url": "#contact"
               },
               "socialLabel": "Follow EduRise",
@@ -270,42 +276,42 @@
                 {
                   "id": "pgdm",
                   "title": "PGDM",
-                  "description": "Post Graduate Diploma in Management",
+                  "text": "Post Graduate Diploma in Management",
                   "image": "/images/course-pgdm-v3.webp",
                   "imageAlt": "MBA students in blazers attending a lecture"
                 },
                 {
                   "id": "pgdm-ib",
                   "title": "PGDM (IB)",
-                  "description": "PGDM in International\nBusiness",
+                  "text": "PGDM in International\nBusiness",
                   "image": "/images/course-pgdm-ib-v3.webp",
                   "imageAlt": "Student with glasses holding books on campus"
                 },
                 {
                   "id": "pgdm-fm",
                   "title": "PGDM (FM)",
-                  "description": "PGDM in Financial\nManagement",
+                  "text": "PGDM in Financial\nManagement",
                   "image": "/images/course-pgdm-fm-v3.webp",
                   "imageAlt": "Student holding a laptop in a bright campus building"
                 },
                 {
                   "id": "pgdm-bda",
                   "title": "PGDM (BDA)",
-                  "description": "PGDM in Business\nData Analytics",
+                  "text": "PGDM in Business\nData Analytics",
                   "image": "/images/course-pgdm-bda-v3.webp",
                   "imageAlt": "Smiling student with a backpack outside a campus building"
                 },
                 {
                   "id": "executive-pgdm",
                   "title": "Executive PGDM",
-                  "description": "For Working\nProfessionals",
+                  "text": "For Working\nProfessionals",
                   "image": "/images/course-executive-pgdm-v3.webp",
                   "imageAlt": "Three professionals working together on a laptop"
                 },
                 {
                   "id": "certificate-programs",
                   "title": "Certificate Programs",
-                  "description": "Specialized Short-Term\nManagement Courses",
+                  "text": "Specialized Short-Term\nManagement Courses",
                   "image": "/images/course-certificate-v3.webp",
                   "imageAlt": "Graduation cap resting on a stack of books"
                 }

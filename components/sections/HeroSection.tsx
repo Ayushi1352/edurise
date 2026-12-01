@@ -77,11 +77,11 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
         </p>
         <div className="mt-7 flex flex-wrap gap-3 sm:gap-4 lg:mt-[2rem] lg:gap-[2.25rem]">
           <a href={data.primaryButton.url} className={`${buttonClass} ${button} lg:w-[18.81rem]`}>
-            {data.primaryButton.label}
+            {data.primaryButton.text}
             <Icon name="LuArrowRight" className={`${buttonArrow} size-[1.15em]`} strokeWidth={2.2} />
           </a>
           <a href={data.secondaryButton.url} className={`${outlineButtonClass} ${button} lg:w-[18.94rem]`}>
-            {data.secondaryButton.label}
+            {data.secondaryButton.text}
             <Icon name="LuArrowRight" className={`${buttonArrow} size-[1.15em]`} strokeWidth={2.2} />
           </a>
         </div>

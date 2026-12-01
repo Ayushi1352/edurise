@@ -65,6 +65,7 @@ export const Footer = async ({ data, company, links = [], logoUrl }: Props) => {
           <h2 className={heading}>{data.contactTitle}</h2>
           <ul className="mt-3 border-t lg:mt-[1.4rem] lg:border-t-[0.125rem]">
             {company.contactItems.map((item) => {
+              const value = item.lines.join(" ");
               const external = item.url.startsWith("http");
               return (
                 <li key={item.id} className="border-b lg:border-b-[0.125rem]">
@@ -72,13 +73,13 @@ export const Footer = async ({ data, company, links = [], logoUrl }: Props) => {
                     href={item.url}
                     target={external ? "_blank" : undefined}
                     rel={external ? "noopener noreferrer" : undefined}
-                    aria-label={`${item.label}: ${item.text}`}
+                    aria-label={`${item.title}: ${value}`}
                     className="group flex items-center gap-4 py-3 text-[0.98rem] text-[var(--color-white)] sm:text-[1.05rem] lg:h-[4rem] lg:gap-0 lg:py-0 lg:text-[1.6rem]"
                   >
                     <span className="grid w-8 shrink-0 place-items-center text-[var(--color-gold)] lg:w-[2.88rem]">
                       <Icon name={item.icon} className="size-6 transition-transform duration-300 group-hover:scale-110 lg:size-[2.4rem]" strokeWidth={2} />
                     </span>
-                    <span className="min-w-0 break-words transition-colors group-hover:text-[var(--color-gold)] lg:ml-[2.75rem] lg:whitespace-nowrap">{item.text}</span>
+                    <span className="min-w-0 break-words transition-colors group-hover:text-[var(--color-gold)] lg:ml-[2.75rem] lg:whitespace-nowrap">{value}</span>
                   </a>
                 </li>
               );
