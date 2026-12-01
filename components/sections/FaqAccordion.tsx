@@ -31,7 +31,7 @@ export const FaqAccordion = ({ items }: { items: FaqItem[] }) => {
                 }`}
               >
                 {item.question}
-                <span className="grid size-7 shrink-0 place-items-center lg:mr-0 lg:size-[2.5rem]">
+                <span className="grid size-7 shrink-0 place-items-center lg:size-[2.5rem]">
                   {isOpen ? (
                     <Icon name="LuX" className="size-5 text-[var(--color-navy)] lg:size-[1.6rem]" strokeWidth={2.4} />
                   ) : (
@@ -48,7 +48,7 @@ export const FaqAccordion = ({ items }: { items: FaqItem[] }) => {
             >
               <div className="min-h-0 overflow-hidden">
                 <p className="pb-6 pr-8 font-ui text-[0.95rem] font-medium leading-[1.6] text-[var(--color-text-muted)] sm:text-[1.05rem] lg:pb-[2.5rem] lg:pr-0 lg:text-[1.405rem] lg:leading-[2.25rem]">
-                  {item.answerLines.map((line) => (
+                  {item.answer.split("\n").map((line) => (
                     <span key={line} className="lg:block">
                       {line}{" "}
                     </span>

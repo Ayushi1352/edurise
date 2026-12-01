@@ -35,7 +35,7 @@ export const WhySection = ({ data }: { data?: WhyData }) => {
             <span className="text-[var(--color-gold-text)] lg:block">{data.titleAccent}</span>
           </h2>
           <p className="mt-4 font-ui text-[1.05rem] leading-[1.6] text-[var(--color-text-dark)] sm:text-[1.2rem] lg:mt-[1.9rem] lg:text-[2.22rem] lg:leading-[2.94rem]">
-            {data.descriptionLines.map((line) => (
+            {data.description.split("\n").map((line) => (
               <span key={line} className="lg:block">
                 {line}{" "}
               </span>

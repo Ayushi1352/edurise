@@ -15,7 +15,6 @@
   --color-navy: #01214c;
   --color-navy-header: #00264a;
   --color-navy-deep: #001d47;
-  --color-navy-soft: #0b2a57;
   --color-gold: #fdb702;
   --color-gold-text: #fbad04;
   --color-gold-dark: #e09c00;
@@ -26,9 +25,6 @@
   --color-text-muted: #3b4556;
   --color-text-soft: #4b5563;
   --color-white: #ffffff;
-  --color-white-80: rgba(255, 255, 255, 0.8);
-  --color-white-60: rgba(255, 255, 255, 0.6);
-  --color-white-35: rgba(255, 255, 255, 0.35);
   --color-link: #1a5fd8;
 
   /* Backgrounds and borders */
@@ -52,7 +48,6 @@
   --color-instagram: linear-gradient(45deg, #f9a12e 0%, #e8336c 45%, #a12ec2 100%);
 
   /* Shadows */
-  --color-shadow: rgba(1, 33, 76, 0.1);
   --color-shadow-strong: rgba(1, 33, 76, 0.22);
   --color-shadow-gold: rgba(224, 156, 0, 0.45);
   --color-shadow-menu: rgba(1, 33, 76, 0.25);

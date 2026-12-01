@@ -18,14 +18,7 @@ const linkClass = (current: boolean) =>
   From 1024px up the sizes come from the 1920px design (1 design pixel = 0.0625rem).
 */
 export const Header = ({ data, company }: { data?: HeaderData; company: CompanyData }) => {
-  const [ids] = useState(() => {
-    const list = data?.navLinks.map((link) => sectionId(link.url)) ?? [];
-    if (data?.buttonUrl?.startsWith("#")) {
-      const btnId = sectionId(data.buttonUrl);
-      if (!list.includes(btnId)) list.push(btnId);
-    }
-    return list;
-  });
+  const [ids] = useState(() => data?.navLinks.map((link) => sectionId(link.url)) ?? []);
   const { active, scrolled } = useActiveSection(ids);
   const [open, setOpen] = useState(false);
 
@@ -38,6 +31,8 @@ export const Header = ({ data, company }: { data?: HeaderData; company: CompanyD
 
   if (!data) return null;
   const { announcement } = data;
+  // the "Contact Us" button already leads to the contact section, so its link is left out of both menus
+  const menuLinks = data.navLinks.filter((link) => link.url !== data.buttonUrl);
 
   /** The logo scrolls back to the top and drops any "#section" from the address bar, without reloading the page */
   const goHome = (event: React.MouseEvent<HTMLAnchorElement>) => {
@@ -60,7 +55,7 @@ export const Header = ({ data, company }: { data?: HeaderData; company: CompanyD
           <a href={announcement.linkUrl} className="text-[var(--color-link)] underline underline-offset-2 transition-colors hover:text-[var(--color-navy)]">
             {announcement.linkText}
           </a>
-          .
+          {announcement.textEnd}
         </span>
       </p>
 
@@ -86,7 +81,7 @@ export const Header = ({ data, company }: { data?: HeaderData; company: CompanyD
           </Link>
 
           <nav aria-label={data.mainNavLabel} className="ml-auto hidden items-center gap-[2.94rem] lg:flex">
-            {data.navLinks.map((link) => {
+            {menuLinks.map((link) => {
               const current = sectionId(link.url) === active;
               return (
                 <a key={link.id} href={link.url} aria-current={current ? "location" : undefined} className={linkClass(current)}>
@@ -126,7 +121,7 @@ export const Header = ({ data, company }: { data?: HeaderData; company: CompanyD
         >
           <div className="min-h-0 overflow-y-auto">
             <ul className="flex flex-col px-5 py-4 sm:px-6">
-              {data.navLinks.map((link) => (
+              {menuLinks.map((link) => (
                 <li key={link.id}>
                   <a
                     href={link.url}

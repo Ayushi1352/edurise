@@ -1,9 +1,9 @@
 import Link from "next/link";
 import rawData from "@/data/templates.json";
-import type { EduRiseTemplateData } from "@/types/templates.types";
+import type { EducationTemplateData } from "@/types/templates.types";
 import { buttonClass } from "@/components/ui/buttonStyles";
 
-const templateData: EduRiseTemplateData = rawData;
+const templateData: EducationTemplateData = rawData;
 const notFound = templateData.common.metadata.notFound;
 
 /** The 404 page between the header and the footer; every text comes from templates.json */

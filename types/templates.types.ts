@@ -15,7 +15,6 @@ export interface SiteMetadataData {
   title: string;
   description: string;
   lang: string;
-  /** the 404 page */
   notFound: {
     title: string;
     subtitle: string;
@@ -38,7 +37,6 @@ export interface ButtonData {
 
 export interface ContactItem {
   id: string;
-  /** a name from components/ui/Icon.tsx */
   icon: string;
   label: string;
   text: string;
@@ -53,34 +51,21 @@ export interface SocialLink {
 }
 
 export interface CompanyData {
-  name: string;
-  tagline: string;
   logo: string;
   logoAlt: string;
   logoWidth: number;
   logoHeight: number;
-  contactInfo?: {
-    address: string;
-    phone: string;
-    email: string;
-  };
   contactItems: ContactItem[];
 }
 
 export interface FooterData {
   backgroundImage: string;
-  logoUrl: string;
-  /** the paragraph under the logo, one entry per line of the design */
-  descriptionLines: string[];
-  linksLabel: string;
-  links: LinkItem[];
-  contactsTitle: string;
-  /** which of the company contact details the footer lists, in order */
-  contactIds: string[];
+  description: string;
+  quickLinksTitle: string;
+  contactTitle: string;
   socialTitle: string;
   socialLabel: string;
   socialLinks: SocialLink[];
-  /** "{year}" is replaced by the current year */
   copyrightText: string;
 }
 
@@ -88,6 +73,7 @@ export interface AnnouncementData {
   icon: string;
   text: string;
   linkText: string;
+  textEnd: string;
   linkUrl: string;
 }
 
@@ -104,30 +90,15 @@ export interface HeaderData {
   closeMenuLabel: string;
 }
 
-/** A title with its highlighted words (titleAccent) in gold */
-export interface SplitTitle {
+export interface HeroData {
+  id: string;
   titleTop: string;
   titleAccent: string;
-}
-
-/** Centred section intro: icon and label between two gold lines, title, one line of text */
-export interface SectionIntro extends SplitTitle {
-  id: string;
-  /** icon in front of the label (a name from components/ui/Icon.tsx) */
-  icon: string;
-  label: string;
-  description: string;
-}
-
-export interface HeroData extends SplitTitle {
-  id: string;
   titleBottom: string;
-  /** the paragraph, one entry per line of the design */
-  descriptionLines: string[];
+  description: string;
   image: string;
   imageWidth: number;
   imageHeight: number;
-  /** the same photo cropped around the student, for phones and tablets */
   mobileImage: string;
   mobileImageWidth: number;
   mobileImageHeight: number;
@@ -146,39 +117,50 @@ export interface RecognitionItem {
   height: number;
 }
 
-export interface AboutData extends SplitTitle {
+export interface AboutData {
   id: string;
-  admissionIcon: string;
-  admissionLabel: string;
-  admissionText: string;
-  admissionUrl: string;
-  descriptionLines: string[];
-  recognitionsTitleTop: string;
-  recognitionsTitleAccent: string;
-  recognitions: RecognitionItem[];
+  admission: {
+    icon: string;
+    label: string;
+    text: string;
+    url: string;
+  };
+  titleTop: string;
+  titleAccent: string;
+  description: string;
+  recognitions: {
+    titleTop: string;
+    titleAccent: string;
+    items: RecognitionItem[];
+  };
 }
 
 export interface CourseItem {
   id: string;
   title: string;
-  icon: string;
-  /** one entry per line of the card */
-  descriptionLines: string[];
-  /** the course's name in the contact form's list */
-  formName: string;
+  description: string;
   image: string;
   imageAlt: string;
-  url: string;
 }
 
-export interface CoursesData extends SectionIntro {
+export interface CoursesData {
+  id: string;
+  icon: string;
+  label: string;
+  titleTop: string;
+  titleAccent: string;
+  description: string;
+  cardIcon: string;
+  cardUrl: string;
   items: CourseItem[];
 }
 
-export interface WhyData extends SplitTitle {
+export interface WhyData {
   id: string;
   label: string;
-  descriptionLines: string[];
+  titleTop: string;
+  titleAccent: string;
+  description: string;
   image: string;
   imageAlt: string;
 }
@@ -187,13 +169,18 @@ export interface FacultyItem {
   id: string;
   name: string;
   role: string;
-  /** one entry per line of the card */
-  focusLines: string[];
+  focus: string;
   image: string;
   imageAlt: string;
 }
 
-export interface FacultyData extends SectionIntro {
+export interface FacultyData {
+  id: string;
+  icon: string;
+  label: string;
+  titleTop: string;
+  titleAccent: string;
+  description: string;
   badgeIcon: string;
   previousLabel: string;
   nextLabel: string;
@@ -204,40 +191,46 @@ export interface EmployerItem {
   id: string;
   name: string;
   image: string;
-  /** the logo's size in the 1920px design (its file is cut at that size) */
   width: number;
   height: number;
 }
 
-export interface HiringData extends SectionIntro {
+export interface HiringData {
+  id: string;
+  icon: string;
+  label: string;
+  titleTop: string;
+  titleAccent: string;
+  description: string;
   employers: EmployerItem[];
 }
 
 export interface FaqItem {
   id: string;
   question: string;
-  /** one entry per line of the design */
-  answerLines: string[];
+  answer: string;
 }
 
-export interface FaqData extends SplitTitle {
+export interface FaqData {
   id: string;
   label: string;
-  /** words at the start of the second title line that stay navy ("You") */
+  titleTop: string;
   titleAccentLead: string;
+  titleAccent: string;
   image: string;
   imageAlt: string;
   items: FaqItem[];
 }
 
-export interface ContactData extends SplitTitle {
+export interface ContactData {
   id: string;
   icon: string;
   label: string;
-  descriptionLines: string[];
+  titleTop: string;
+  titleAccent: string;
+  description: string;
 }
 
-/** A form field: its placeholder (also its accessible name) and the icon in front (a name from components/ui/Icon.tsx) */
 export interface FormField {
   placeholder: string;
   icon: string;
@@ -251,6 +244,7 @@ export interface ContactFormData {
     course: FormField;
     message: FormField;
   };
+  courseOptions: string[];
   button: string;
   sending: string;
   successTitle: string;
@@ -267,7 +261,7 @@ export interface TemplateComponent {
   component: string;
 }
 
-export interface EduRiseTemplateData {
+export interface EducationTemplateData {
   common: {
     theme: ThemeData;
     metadata: SiteMetadataData;

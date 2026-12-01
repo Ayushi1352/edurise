@@ -20,7 +20,7 @@ export const HiringSection = ({ data }: { data?: HiringData }) => {
         titleAccent={data.titleAccent}
         description={data.description}
         labelSizeClass="font-heading text-[1.2rem] font-extrabold lg:text-[2.68rem]"
-        labelLineClass="h-[0.1875rem] w-10 lg:h-[0.1875rem] lg:w-[5.06rem]"
+        labelLineClass="h-[0.1875rem] w-10 lg:w-[5.06rem]"
         labelIconClass="size-7 lg:size-[2.9rem]"
         labelGapClass="gap-3 lg:gap-[2rem]"
         titleClassName="lg:mt-[0.9rem] lg:text-[4.71rem] lg:leading-[5rem]"

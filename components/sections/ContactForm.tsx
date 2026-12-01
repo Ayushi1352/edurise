@@ -49,7 +49,7 @@ const SelectField = ({ name, field: data, options }: { name: string; field: Form
 };
 
 /** The "Get in Touch" form; dummy submit with a thank-you message in place of the button */
-export const ContactForm = ({ data, courseOptions }: { data?: ContactFormData; courseOptions: string[] }) => {
+export const ContactForm = ({ data }: { data?: ContactFormData }) => {
   const submit = useDummySubmit();
   if (!data) return null;
   const { fields } = data;
@@ -66,7 +66,7 @@ export const ContactForm = ({ data, courseOptions }: { data?: ContactFormData; c
       <Field name="name" field={fields.name} autoComplete="name" />
       <Field name="email" type="email" field={fields.email} autoComplete="email" />
       <Field name="phone" type="tel" field={fields.phone} autoComplete="tel" />
-      <SelectField name="course" field={fields.course} options={courseOptions} />
+      <SelectField name="course" field={fields.course} options={data.courseOptions} />
       <label className="relative block sm:col-span-2">
         <Icon name={fields.message.icon} className={`${iconClass} top-3.5 lg:top-[1.1rem]`} strokeWidth={1.6} />
         <textarea

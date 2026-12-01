@@ -2,7 +2,7 @@ import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import { Albert_Sans, Figtree, Merriweather, Montserrat, Noto_Sans, Plus_Jakarta_Sans } from "next/font/google";
 import rawData from "@/data/templates.json";
-import type { EduRiseTemplateData } from "@/types/templates.types";
+import type { EducationTemplateData } from "@/types/templates.types";
 import { Header } from "@/components/common/Header";
 import { Footer } from "@/components/common/Footer";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
@@ -16,10 +16,10 @@ const montserrat = Montserrat({ subsets: ["latin"], fallback: ["Arial", "sans-se
 const notoSans = Noto_Sans({ subsets: ["latin"], fallback: ["Arial", "sans-serif"], variable: "--font-noto-sans" });
 const merriweather = Merriweather({ subsets: ["latin"], fallback: ["Georgia", "Times New Roman", "serif"], variable: "--font-merriweather" });
 
-const templateData: EduRiseTemplateData = rawData;
+const templateData: EducationTemplateData = rawData;
 const sectionData = templateData.categories.Education.sections;
 const commonData = templateData.common;
-const headerData = sectionData.Header?.variants?.EduRiseHeader1;
+const headerData = sectionData.Header?.variants?.EducationHeader1;
 
 const rootVariables = {
   "--font-primary": commonData.theme.fonts.primary,
@@ -57,7 +57,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Header data={headerData} company={commonData.company} />
           {children}
           <ScrollReveal />
-          <Footer data={commonData.Footer} company={commonData.company} />
+          <Footer data={commonData.Footer} company={commonData.company} links={headerData?.navLinks} logoUrl={headerData?.logoUrl} />
         </div>
       </body>
     </html>

@@ -6,12 +6,10 @@ import { scrollMargin, sectionSpace, sidePadding } from "@/components/ui/section
 type Props = {
   data?: ContactData;
   form?: ContactFormData;
-  /** choices of the form’s course list (built in app/page.tsx from the Courses section) */
-  courseOptions: string[];
 };
 
 /** Centred heading, then the message form on a white card over soft blue curves (sizes from the 1920px design) */
-export const ContactSection = ({ data, form, courseOptions }: Props) => {
+export const ContactSection = ({ data, form }: Props) => {
   if (!data) return null;
 
   return (
@@ -26,7 +24,7 @@ export const ContactSection = ({ data, form, courseOptions }: Props) => {
           icon={data.icon}
           titleTop={data.titleTop}
           titleAccent={data.titleAccent}
-          description={data.descriptionLines}
+          description={data.description}
           labelSizeClass="font-ui text-[1.1rem] font-extrabold lg:text-[2.2rem]"
           labelLineClass="h-[0.2rem] w-8 lg:h-[0.28rem] lg:w-[3.2rem]"
           labelIconClass="size-6 lg:size-[2.35rem]"
@@ -39,7 +37,7 @@ export const ContactSection = ({ data, form, courseOptions }: Props) => {
           data-reveal
           className="mx-auto mt-6 max-w-[44rem] rounded-2xl bg-[var(--color-white)] px-4 pb-5 pt-4 shadow-[0_1.2rem_2.5rem_-1.2rem_var(--color-shadow-strong)] sm:mt-8 sm:px-6 sm:pb-6 sm:pt-6 lg:mt-[2.5rem] lg:w-[80rem] lg:max-w-none lg:rounded-[1.5rem] lg:px-[2.5rem] lg:pb-[2rem] lg:pt-[2.25rem]"
         >
-          <ContactForm data={form} courseOptions={courseOptions} />
+          <ContactForm data={form} />
         </div>
       </div>
     </section>

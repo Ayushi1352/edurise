@@ -7,7 +7,7 @@ export const sectionId = (url: string) => url.replace(/^#/, "");
 
 /**
  * Keeps track of the section at the middle of the screen, so its link is shown as the current one.
- * The current link is the last menu section whose top has passed the middle of the screen.
+ * The current link is the section that covers the middle of the screen (the first one near the top of the page).
  */
 export const useActiveSection = (ids: string[]) => {
   const [active, setActive] = useState(ids[0]);

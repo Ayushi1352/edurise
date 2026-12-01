@@ -1,5 +1,5 @@
 import Image from "next/image";
-import type { CompanyData, FooterData } from "@/types/templates.types";
+import type { CompanyData, FooterData, LinkItem } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { fill } from "@/components/ui/text";
 
@@ -14,11 +14,12 @@ const heading = "font-serif text-[1.6rem] font-bold leading-none text-[var(--col
 /*
   The dark library photo behind everything. Logo, text and links on the left; a thin line; contact details and
   social links on the right; the copyright line under a full-width rule (sizes from the 1920px design).
+  The menu (`links`) and the logo's link (`logoUrl`) are the header's.
 */
-export const Footer = async ({ data, company }: { data?: FooterData; company: CompanyData }) => {
+type Props = { data?: FooterData; company: CompanyData; links?: LinkItem[]; logoUrl?: string };
+
+export const Footer = async ({ data, company, links = [], logoUrl }: Props) => {
   if (!data) return null;
-  // the footer lists the company contact details in its own order
-  const contactItems = data.contactIds.flatMap((id) => company.contactItems.filter((item) => item.id === id));
   const copyright = fill(data.copyrightText, { year: await currentYear() });
 
   return (
@@ -31,19 +32,19 @@ export const Footer = async ({ data, company }: { data?: FooterData; company: Co
       <div className="px-5 pb-5 pt-10 sm:px-8 sm:pt-12 lg:flex lg:p-0 lg:pb-[3.25rem]">
         {/* logo, text and links */}
         <div className="lg:w-[50.31rem] lg:shrink-0 lg:pl-[7.88rem] lg:pt-[4rem]">
-          <a href={data.logoUrl} aria-label={company.logoAlt} className="inline-block">
+          <a href={logoUrl} aria-label={company.logoAlt} className="inline-block">
             <Image src={company.logo} alt={company.logoAlt} width={company.logoWidth} height={company.logoHeight} quality={90} sizes="(min-width: 1024px) 432px, 232px" className="h-auto w-[12rem] sm:w-[14.5rem] lg:w-[27rem]" />
           </a>
           <p className="mt-4 max-w-[28rem] text-[1rem] leading-[1.55] text-[var(--color-white)] sm:text-[1.05rem] lg:mt-[0.6rem] lg:max-w-none lg:text-[1.69rem] lg:leading-[2.31rem]">
-            {data.descriptionLines.map((line) => (
+            {data.description.split("\n").map((line) => (
               <span key={line} className="lg:block">
                 {line}{" "}
               </span>
             ))}
           </p>
-          <nav aria-label={data.linksLabel} className="mt-6 lg:mt-[2.4rem]">
+          <nav aria-label={data.quickLinksTitle} className="mt-6 lg:mt-[2.4rem]">
             <ul className="grid max-w-[24rem] grid-cols-2 gap-x-6 gap-y-3 lg:max-w-none lg:grid-cols-[21.31rem_auto] lg:gap-x-0 lg:gap-y-0">
-              {data.links.map((link) => (
+              {links.map((link) => (
                 <li key={link.id}>
                   <a
                     href={link.url}
@@ -61,12 +62,12 @@ export const Footer = async ({ data, company }: { data?: FooterData; company: Co
 
         {/* contact details and social links */}
         <div className="mt-8 border-t border-[var(--color-footer-divider)] pt-6 lg:ml-[10.94rem] lg:mt-0 lg:w-[42.31rem] lg:border-0 lg:pt-[5.4rem]">
-          <h2 className={heading}>{data.contactsTitle}</h2>
-          <ul className="mt-3 border-t border-[var(--color-footer-line)]/70 lg:mt-[1.4rem] lg:border-t-[0.125rem]">
-            {contactItems.map((item) => {
+          <h2 className={heading}>{data.contactTitle}</h2>
+          <ul className="mt-3 border-t lg:mt-[1.4rem] lg:border-t-[0.125rem]">
+            {company.contactItems.map((item) => {
               const external = item.url.startsWith("http");
               return (
-                <li key={item.id} className="border-b border-[var(--color-footer-line)]/70 lg:border-b-[0.125rem]">
+                <li key={item.id} className="border-b lg:border-b-[0.125rem]">
                   <a
                     href={item.url}
                     target={external ? "_blank" : undefined}

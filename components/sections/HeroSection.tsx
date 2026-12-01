@@ -69,7 +69,7 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
         </h1>
         <span aria-hidden="true" className="mt-5 block h-[0.3rem] w-24 rounded-full bg-[var(--color-gold)] lg:mt-[1.13rem] lg:h-[0.44rem] lg:w-[9.5rem]" />
         <p className="mt-5 max-w-[36rem] font-sans text-[1rem] leading-[1.6] text-[var(--color-white)] sm:text-[1.1rem] lg:mt-[1.69rem] lg:max-w-none lg:text-[1.485rem] lg:leading-[2.25rem]">
-          {data.descriptionLines.map((line) => (
+          {data.description.split("\n").map((line) => (
             <span key={line} className="lg:block">
               {line}{" "}
             </span>
@@ -95,7 +95,7 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
         </picture>
         {/* phones and tablets: a smoothstep fade (flat at both ends, so no visible edge) that runs the navy text block into the photo without a dividing line */}
         <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 -top-px h-[55%] lg:hidden" style={{ background: mobileFade }} />
-        <span aria-hidden="true" className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-[var(--color-navy-deep)] from-[35%] via-[var(--color-navy-deep)]/90 via-[48%] to-transparent to-[65%] lg:block" />
+        <span aria-hidden="true" className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-[var(--color-navy-deep)] from-[35%] to-transparent to-[65%] lg:block" />
       </div>
     </section>
   );

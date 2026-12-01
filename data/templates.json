@@ -23,17 +23,10 @@
       }
     },
     "company": {
-      "name": "EduRise",
-      "tagline": "Learning Academy",
       "logo": "/images/edurise-logo.webp",
       "logoAlt": "EduRise Learning Academy",
       "logoWidth": 2093,
       "logoHeight": 516,
-      "contactInfo": {
-        "address": "123 Main St, New York, NY, USA",
-        "phone": "+1 000000000",
-        "email": "info@xyz.com"
-      },
       "contactItems": [
         {
           "id": "email",
@@ -60,60 +53,9 @@
     },
     "Footer": {
       "backgroundImage": "/images/footer-library-v3.webp",
-      "descriptionLines": [
-        "Empowering students with quality education,",
-        "industry exposure, and career-ready skills for a",
-        "brighter and successful future."
-      ],
-      "linksLabel": "Footer navigation",
-      "links": [
-        {
-          "id": "home",
-          "label": "Home",
-          "url": "#home"
-        },
-        {
-          "id": "about-us",
-          "label": "About Us",
-          "url": "#about"
-        },
-        {
-          "id": "our-courses",
-          "label": "Our Courses",
-          "url": "#courses"
-        },
-        {
-          "id": "why-choose-us",
-          "label": "Why Choose Us",
-          "url": "#why-edurise"
-        },
-        {
-          "id": "our-faculty",
-          "label": "Our Faculty",
-          "url": "#faculty"
-        },
-        {
-          "id": "student-work",
-          "label": "Student Work",
-          "url": "#student-work"
-        },
-        {
-          "id": "faqs",
-          "label": "FAQs",
-          "url": "#faqs"
-        },
-        {
-          "id": "contact-us",
-          "label": "Contact Us",
-          "url": "#contact"
-        }
-      ],
-      "contactsTitle": "Contact Info",
-      "contactIds": [
-        "email",
-        "phone",
-        "address"
-      ],
+      "description": "Empowering students with quality education,\nindustry exposure, and career-ready skills for a\nbrighter and successful future.",
+      "quickLinksTitle": "Footer navigation",
+      "contactTitle": "Contact Info",
       "socialTitle": "Follow Us:",
       "socialLabel": "Follow EduRise",
       "socialLinks": [
@@ -142,8 +84,7 @@
           "url": "https://www.youtube.com/"
         }
       ],
-      "copyrightText": "© {year} EduRise Learning Academy. All Rights Reserved. Powered by Lestow",
-      "logoUrl": "/"
+      "copyrightText": "© {year} EduRise Learning Academy. All Rights Reserved. Powered by Lestow"
     }
   },
   "categories": {
@@ -151,11 +92,12 @@
       "sections": {
         "Header": {
           "variants": {
-            "EduRiseHeader1": {
+            "EducationHeader1": {
               "announcement": {
                 "icon": "FaGraduationCap",
                 "text": "Classes will be held online until Friday 8 May 2026. For more information, please",
                 "linkText": "see here",
+                "textEnd": ".",
                 "linkUrl": "#contact"
               },
               "logoUrl": "/",
@@ -195,6 +137,11 @@
                   "id": "faqs",
                   "label": "FAQs",
                   "url": "#faqs"
+                },
+                {
+                  "id": "contact-us",
+                  "label": "Contact Us",
+                  "url": "#contact"
                 }
               ],
               "buttonText": "Contact Us",
@@ -208,15 +155,12 @@
         },
         "Hero": {
           "variants": {
-            "EduRiseHero1": {
+            "EducationHero1": {
               "id": "home",
               "titleTop": "Welcome To",
               "titleAccent": "EduRise",
               "titleBottom": "Learning Academy",
-              "descriptionLines": [
-                "We want every student and study partner to feel that they are part of a common",
-                "good and cohesive team. We help our teams form stronger relationships."
-              ],
+              "description": "We want every student and study partner to feel that they are part of a common\ngood and cohesive team. We help our teams form stronger relationships.",
               "image": "/images/hero-campus-v3.webp",
               "imageWidth": 1920,
               "imageHeight": 1080,
@@ -270,134 +214,100 @@
         },
         "About": {
           "variants": {
-            "EduRiseAbout1": {
+            "EducationAbout1": {
               "id": "about",
-              "admissionIcon": "FaGraduationCap",
-              "admissionLabel": "Admissions–2026 :",
-              "admissionText": "PGDM, PGDM(IB), PGDM(FM) & PGDM(BDA) (Batch 2026–28)",
-              "admissionUrl": "#contact",
+              "admission": {
+                "icon": "FaGraduationCap",
+                "label": "Admissions–2026 :",
+                "text": "PGDM, PGDM(IB), PGDM(FM) & PGDM(BDA) (Batch 2026–28)",
+                "url": "#contact"
+              },
               "titleTop": "Welcome to",
               "titleAccent": "EduRise Learning Academy",
-              "descriptionLines": [
-                "EduRise Learning Academy (ERLA), established in 2010, is a premier business school in India known for its excellence in management",
-                "education, research, and industry engagement. Located in New Delhi, ERLA offers a dynamic and career-oriented learning environment, fostering",
-                "innovation, leadership, and global perspectives. With a focus on academic rigor, corporate exposure, and holistic development, the institute",
-                "prepares future-ready professionals to make a meaningful impact in the business world."
-              ],
-              "recognitionsTitleTop": "Recognitions &",
-              "recognitionsTitleAccent": "Approvals",
-              "recognitions": [
-                {
-                  "id": "saqs",
-                  "image": "/images/recognition-saqs.webp",
-                  "imageAlt": "SAQS Accredited",
-                  "width": 276,
-                  "height": 180
-                },
-                {
-                  "id": "great-place-to-work",
-                  "image": "/images/recognition-great-place-to-work.webp",
-                  "imageAlt": "Great Place To Work Certified",
-                  "width": 144,
-                  "height": 211
-                },
-                {
-                  "id": "aacsb",
-                  "image": "/images/recognition-aacsb.webp",
-                  "imageAlt": "AACSB Business Education Alliance Member",
-                  "width": 359,
-                  "height": 154
-                }
-              ]
+              "description": "EduRise Learning Academy (ERLA), established in 2010, is a premier business school in India known for its excellence in management\neducation, research, and industry engagement. Located in New Delhi, ERLA offers a dynamic and career-oriented learning environment, fostering\ninnovation, leadership, and global perspectives. With a focus on academic rigor, corporate exposure, and holistic development, the institute\nprepares future-ready professionals to make a meaningful impact in the business world.",
+              "recognitions": {
+                "titleTop": "Recognitions &",
+                "titleAccent": "Approvals",
+                "items": [
+                  {
+                    "id": "saqs",
+                    "image": "/images/recognition-saqs.webp",
+                    "imageAlt": "SAQS Accredited",
+                    "width": 276,
+                    "height": 180
+                  },
+                  {
+                    "id": "great-place-to-work",
+                    "image": "/images/recognition-great-place-to-work.webp",
+                    "imageAlt": "Great Place To Work Certified",
+                    "width": 144,
+                    "height": 211
+                  },
+                  {
+                    "id": "aacsb",
+                    "image": "/images/recognition-aacsb.webp",
+                    "imageAlt": "AACSB Business Education Alliance Member",
+                    "width": 359,
+                    "height": 154
+                  }
+                ]
+              }
             }
           }
         },
         "Courses": {
           "variants": {
-            "EduRiseCourses1": {
+            "EducationCourses1": {
               "id": "courses",
               "icon": "FaGraduationCap",
               "label": "Our Courses",
               "titleTop": "Explore Our",
               "titleAccent": "Academic Programs",
               "description": "Industry-focused management programs designed to build leadership, analytical and strategic skills for a successful career.",
+              "cardIcon": "LuGraduationCap",
+              "cardUrl": "#contact",
               "items": [
                 {
                   "id": "pgdm",
                   "title": "PGDM",
-                  "descriptionLines": [
-                    "Post Graduate Diploma in Management"
-                  ],
-                  "formName": "PGDM (Post Graduate Diploma in Management)",
+                  "description": "Post Graduate Diploma in Management",
                   "image": "/images/course-pgdm-v3.webp",
-                  "imageAlt": "MBA students in blazers attending a lecture",
-                  "url": "#contact",
-                  "icon": "LuGraduationCap"
+                  "imageAlt": "MBA students in blazers attending a lecture"
                 },
                 {
                   "id": "pgdm-ib",
                   "title": "PGDM (IB)",
-                  "descriptionLines": [
-                    "PGDM in International",
-                    "Business"
-                  ],
-                  "formName": "PGDM (International Business)",
+                  "description": "PGDM in International\nBusiness",
                   "image": "/images/course-pgdm-ib-v3.webp",
-                  "imageAlt": "Student with glasses holding books on campus",
-                  "url": "#contact",
-                  "icon": "LuGraduationCap"
+                  "imageAlt": "Student with glasses holding books on campus"
                 },
                 {
                   "id": "pgdm-fm",
                   "title": "PGDM (FM)",
-                  "descriptionLines": [
-                    "PGDM in Financial",
-                    "Management"
-                  ],
-                  "formName": "PGDM (Financial Management)",
+                  "description": "PGDM in Financial\nManagement",
                   "image": "/images/course-pgdm-fm-v3.webp",
-                  "imageAlt": "Student holding a laptop in a bright campus building",
-                  "url": "#contact",
-                  "icon": "LuGraduationCap"
+                  "imageAlt": "Student holding a laptop in a bright campus building"
                 },
                 {
                   "id": "pgdm-bda",
                   "title": "PGDM (BDA)",
-                  "descriptionLines": [
-                    "PGDM in Business",
-                    "Data Analytics"
-                  ],
-                  "formName": "PGDM (Business Data Analytics)",
+                  "description": "PGDM in Business\nData Analytics",
                   "image": "/images/course-pgdm-bda-v3.webp",
-                  "imageAlt": "Smiling student with a backpack outside a campus building",
-                  "url": "#contact",
-                  "icon": "LuGraduationCap"
+                  "imageAlt": "Smiling student with a backpack outside a campus building"
                 },
                 {
                   "id": "executive-pgdm",
                   "title": "Executive PGDM",
-                  "descriptionLines": [
-                    "For Working",
-                    "Professionals"
-                  ],
-                  "formName": "Executive PGDM",
+                  "description": "For Working\nProfessionals",
                   "image": "/images/course-executive-pgdm-v3.webp",
-                  "imageAlt": "Three professionals working together on a laptop",
-                  "url": "#contact",
-                  "icon": "LuGraduationCap"
+                  "imageAlt": "Three professionals working together on a laptop"
                 },
                 {
                   "id": "certificate-programs",
                   "title": "Certificate Programs",
-                  "descriptionLines": [
-                    "Specialized Short-Term",
-                    "Management Courses"
-                  ],
-                  "formName": "Certificate Programs",
+                  "description": "Specialized Short-Term\nManagement Courses",
                   "image": "/images/course-certificate-v3.webp",
-                  "imageAlt": "Graduation cap resting on a stack of books",
-                  "url": "#contact",
-                  "icon": "LuGraduationCap"
+                  "imageAlt": "Graduation cap resting on a stack of books"
                 }
               ]
             }
@@ -405,17 +315,12 @@
         },
         "Why": {
           "variants": {
-            "EduRiseWhy1": {
+            "EducationWhy1": {
               "id": "why-edurise",
               "label": "Why Choose EduRise",
               "titleTop": "The Right Choice for",
               "titleAccent": "Your Future",
-              "descriptionLines": [
-                "At EduRise, we combine academic excellence, industry",
-                "exposure, and expert mentorship to help students build",
-                "strong careers, develop leadership skills, and become",
-                "future-ready professionals."
-              ],
+              "description": "At EduRise, we combine academic excellence, industry\nexposure, and expert mentorship to help students build\nstrong careers, develop leadership skills, and become\nfuture-ready professionals.",
               "image": "/images/why-students-v3.webp",
               "imageAlt": "Two smiling students with books, one giving a thumbs up, outside a campus building"
             }
@@ -423,7 +328,7 @@
         },
         "Faculty": {
           "variants": {
-            "EduRiseFaculty1": {
+            "EducationFaculty1": {
               "id": "faculty",
               "icon": "FaGraduationCap",
               "label": "Our Faculty",
@@ -437,10 +342,7 @@
                   "id": "amit-sharma",
                   "name": "Dr. Amit Sharma",
                   "role": "Professor & Program Chair",
-                  "focusLines": [
-                    "Specialization: Strategy &",
-                    "Business Analytics"
-                  ],
+                  "focus": "Specialization: Strategy &\nBusiness Analytics",
                   "image": "/images/faculty-amit-sharma-v3.webp",
                   "imageAlt": "Portrait of Dr. Amit Sharma"
                 },
@@ -448,10 +350,7 @@
                   "id": "neha-gupta",
                   "name": "Prof. Neha Gupta",
                   "role": "Associate Professor",
-                  "focusLines": [
-                    "Specialization: Finance &",
-                    "Investment Management"
-                  ],
+                  "focus": "Specialization: Finance &\nInvestment Management",
                   "image": "/images/faculty-neha-gupta-v3.webp",
                   "imageAlt": "Portrait of Prof. Neha Gupta"
                 },
@@ -459,10 +358,7 @@
                   "id": "rohan-mehta",
                   "name": "Dr. Rohan Mehta",
                   "role": "Associate Professor",
-                  "focusLines": [
-                    "Specialization: Marketing &",
-                    "Digital Business"
-                  ],
+                  "focus": "Specialization: Marketing &\nDigital Business",
                   "image": "/images/faculty-rohan-mehta-v3.webp",
                   "imageAlt": "Portrait of Dr. Rohan Mehta"
                 },
@@ -470,10 +366,7 @@
                   "id": "isha-verma",
                   "name": "Prof. Isha Verma",
                   "role": "Assistant Professor",
-                  "focusLines": [
-                    "Specialization: Human Resource",
-                    "& Organisational Behaviour"
-                  ],
+                  "focus": "Specialization: Human Resource\n& Organisational Behaviour",
                   "image": "/images/faculty-isha-verma-v3.webp",
                   "imageAlt": "Portrait of Prof. Isha Verma"
                 }
@@ -484,7 +377,7 @@
         },
         "Hiring": {
           "variants": {
-            "EduRiseHiring1": {
+            "EducationHiring1": {
               "id": "student-work",
               "icon": "FaBriefcase",
               "label": "Hiring",
@@ -848,7 +741,7 @@
         },
         "Faq": {
           "variants": {
-            "EduRiseFaq1": {
+            "EducationFaq1": {
               "id": "faqs",
               "label": "FAQs",
               "titleTop": "Answers That Keep",
@@ -860,38 +753,22 @@
                 {
                   "id": "apply",
                   "question": "How do I apply to EduRise Learning Academy?",
-                  "answerLines": [
-                    "You can apply online through our official website by filling out the",
-                    "application form and submitting the required documents. Our admissions",
-                    "team will guide you through the next steps."
-                  ]
+                  "answer": "You can apply online through our official website by filling out the\napplication form and submitting the required documents. Our admissions\nteam will guide you through the next steps."
                 },
                 {
                   "id": "requirements",
                   "question": "What are the admission requirements?",
-                  "answerLines": [
-                    "Applicants need a recognised bachelor’s degree with at least 50% marks",
-                    "and a valid score in CAT, XAT, MAT, CMAT or GMAT. Shortlisted candidates",
-                    "are invited for a group discussion and a personal interview."
-                  ]
+                  "answer": "Applicants need a recognised bachelor’s degree with at least 50% marks\nand a valid score in CAT, XAT, MAT, CMAT or GMAT. Shortlisted candidates\nare invited for a group discussion and a personal interview."
                 },
                 {
                   "id": "international",
                   "question": "Can I apply as an international student?",
-                  "answerLines": [
-                    "Yes. International students are welcome to apply with their academic",
-                    "transcripts, a valid passport and proof of English proficiency. Our team",
-                    "will help you with the visa and admission process."
-                  ]
+                  "answer": "Yes. International students are welcome to apply with their academic\ntranscripts, a valid passport and proof of English proficiency. Our team\nwill help you with the visa and admission process."
                 },
                 {
                   "id": "transfer",
                   "question": "How do I transfer from another institution?",
-                  "answerLines": [
-                    "Send your transcripts and course details to our admissions team. We",
-                    "review your previous credits and let you know which of them can be",
-                    "carried over to your EduRise program."
-                  ]
+                  "answer": "Send your transcripts and course details to our admissions team. We\nreview your previous credits and let you know which of them can be\ncarried over to your EduRise program."
                 }
               ]
             }
@@ -899,22 +776,19 @@
         },
         "Contact": {
           "variants": {
-            "EduRiseContact1": {
+            "EducationContact1": {
               "id": "contact",
               "icon": "LuMail",
               "label": "Contact Us",
               "titleTop": "Get in Touch",
               "titleAccent": "With Us",
-              "descriptionLines": [
-                "Have questions about our courses, admissions, or career opportunities?",
-                "Send us a message and our team will get back to you shortly."
-              ]
+              "description": "Have questions about our courses, admissions, or career opportunities?\nSend us a message and our team will get back to you shortly."
             }
           }
         },
         "ContactForm": {
           "variants": {
-            "EduRiseContactForm1": {
+            "EducationContactForm1": {
               "fields": {
                 "name": {
                   "placeholder": "Your Full Name*",
@@ -937,6 +811,14 @@
                   "icon": "LuMessageCircle"
                 }
               },
+              "courseOptions": [
+                "PGDM (Post Graduate Diploma in Management)",
+                "PGDM (International Business)",
+                "PGDM (Financial Management)",
+                "PGDM (Business Data Analytics)",
+                "Executive PGDM",
+                "Certificate Programs"
+              ],
               "button": "Send Message",
               "sending": "Sending…",
               "successTitle": "Thank you, {name}!",
@@ -949,7 +831,7 @@
       "templateComponents": {
         "template-1": {
           "shared": {
-            "Header": "EduRiseHeader1",
+            "Header": "EducationHeader1",
             "Footer": "common.Footer"
           },
           "pages": {
@@ -957,35 +839,35 @@
               "components": [
                 {
                   "key": "Hero",
-                  "component": "EduRiseHero1"
+                  "component": "EducationHero1"
                 },
                 {
                   "key": "About",
-                  "component": "EduRiseAbout1"
+                  "component": "EducationAbout1"
                 },
                 {
                   "key": "Courses",
-                  "component": "EduRiseCourses1"
+                  "component": "EducationCourses1"
                 },
                 {
                   "key": "Why",
-                  "component": "EduRiseWhy1"
+                  "component": "EducationWhy1"
                 },
                 {
                   "key": "Faculty",
-                  "component": "EduRiseFaculty1"
+                  "component": "EducationFaculty1"
                 },
                 {
                   "key": "Hiring",
-                  "component": "EduRiseHiring1"
+                  "component": "EducationHiring1"
                 },
                 {
                   "key": "Faq",
-                  "component": "EduRiseFaq1"
+                  "component": "EducationFaq1"
                 },
                 {
                   "key": "Contact",
-                  "component": "EduRiseContact1"
+                  "component": "EducationContact1"
                 }
               ]
             }

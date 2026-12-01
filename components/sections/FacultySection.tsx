@@ -16,7 +16,7 @@ export const FacultySection = ({ data }: { data?: FacultyData }) => {
         titleAccent={data.titleAccent}
         description={data.description}
         labelSizeClass="font-heading text-[1.15rem] font-extrabold lg:text-[2.54rem]"
-        labelLineClass="h-[0.1875rem] w-10 lg:h-[0.1875rem] lg:w-[5.19rem]"
+        labelLineClass="h-[0.1875rem] w-10 lg:w-[5.19rem]"
         labelIconClass="size-7 lg:size-[3rem]"
         labelGapClass="gap-3 lg:gap-[1.5rem]"
         titleClassName="lg:mt-[1rem] lg:text-[3.68rem] lg:leading-[4.4rem]"

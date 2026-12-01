@@ -1,5 +1,5 @@
 import rawData from "@/data/templates.json";
-import type { EduRiseTemplateData } from "@/types/templates.types";
+import type { EducationTemplateData } from "@/types/templates.types";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { AboutSection } from "@/components/sections/AboutSection";
 import { CoursesSection } from "@/components/sections/CoursesSection";
@@ -9,12 +9,8 @@ import { HiringSection } from "@/components/sections/HiringSection";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { ContactSection } from "@/components/sections/ContactSection";
 
-const templateData: EduRiseTemplateData = rawData;
+const templateData: EducationTemplateData = rawData;
 const sectionData = templateData.categories.Education.sections;
-const coursesData = sectionData.Courses?.variants?.EduRiseCourses1;
-
-// The form’s course list: every program card, by its full name
-const courseOptions = (coursesData?.items ?? []).map((item) => item.formName);
 
 /*
   One landing page built from the EduRise design. The course cards and the admissions banner lead to the contact form.
@@ -23,17 +19,16 @@ const courseOptions = (coursesData?.items ?? []).map((item) => item.formName);
 export default function Home() {
   return (
     <main className="flex-1">
-      <HeroSection data={sectionData.Hero?.variants?.EduRiseHero1} />
-      <AboutSection data={sectionData.About?.variants?.EduRiseAbout1} />
-      <CoursesSection data={coursesData} />
-      <WhySection data={sectionData.Why?.variants?.EduRiseWhy1} />
-      <FacultySection data={sectionData.Faculty?.variants?.EduRiseFaculty1} />
-      <HiringSection data={sectionData.Hiring?.variants?.EduRiseHiring1} />
-      <FaqSection data={sectionData.Faq?.variants?.EduRiseFaq1} />
+      <HeroSection data={sectionData.Hero?.variants?.EducationHero1} />
+      <AboutSection data={sectionData.About?.variants?.EducationAbout1} />
+      <CoursesSection data={sectionData.Courses?.variants?.EducationCourses1} />
+      <WhySection data={sectionData.Why?.variants?.EducationWhy1} />
+      <FacultySection data={sectionData.Faculty?.variants?.EducationFaculty1} />
+      <HiringSection data={sectionData.Hiring?.variants?.EducationHiring1} />
+      <FaqSection data={sectionData.Faq?.variants?.EducationFaq1} />
       <ContactSection
-        data={sectionData.Contact?.variants?.EduRiseContact1}
-        form={sectionData.ContactForm?.variants?.EduRiseContactForm1}
-        courseOptions={courseOptions}
+        data={sectionData.Contact?.variants?.EducationContact1}
+        form={sectionData.ContactForm?.variants?.EducationContactForm1}
       />
     </main>
   );

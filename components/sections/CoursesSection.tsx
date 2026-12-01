@@ -38,7 +38,7 @@ export const CoursesSection = ({ data }: { data?: CoursesData }) => {
         titleAccent={data.titleAccent}
         description={data.description}
         labelSizeClass="font-heading text-[1.15rem] font-extrabold lg:text-[2.54rem]"
-        labelLineClass="h-[0.1875rem] w-10 lg:h-[0.1875rem] lg:w-[6.375rem]"
+        labelLineClass="h-[0.1875rem] w-10 lg:w-[6.375rem]"
         labelIconClass="size-8 lg:size-[4rem]"
         labelGapClass="gap-3 lg:gap-[1.5rem]"
         titleClassName="lg:mt-[1.1rem] lg:text-[4.34rem] lg:leading-[4.9rem]"
@@ -53,7 +53,7 @@ export const CoursesSection = ({ data }: { data?: CoursesData }) => {
             data-reveal-delay={(index % 3) * 100}
             className={`group relative aspect-[4/3] overflow-hidden rounded-[1.1rem] bg-[var(--color-navy)] shadow-[0_0.9rem_1.4rem_-0.8rem_var(--color-shadow-strong)] lg:aspect-auto lg:rounded-[1.375rem] ${cardPlaces[index] ?? ""}`}
           >
-            <a href={course.url} className="absolute inset-0 block">
+            <a href={data.cardUrl} className="absolute inset-0 block">
               <Image
                 src={course.image}
                 alt={course.imageAlt}
@@ -69,7 +69,7 @@ export const CoursesSection = ({ data }: { data?: CoursesData }) => {
               />
               <span className="absolute inset-x-0 bottom-0 flex items-center gap-3 px-4 pb-4 sm:gap-4 sm:px-5 sm:pb-5 lg:gap-0 lg:pb-[1.9rem] lg:pl-[1.625rem] lg:pr-[0.5rem]">
                 <span className="grid size-[3.25rem] shrink-0 place-items-center rounded-[0.7rem] border-[0.09rem] border-[var(--color-gold)] bg-[var(--color-badge-bg)] text-[var(--color-gold)] transition-colors duration-300 group-hover:bg-[var(--color-gold)] group-hover:text-[var(--color-navy)] lg:size-[5.25rem] lg:rounded-[0.875rem] lg:border-[0.1rem]">
-                  <Icon name={course.icon} className="size-7 lg:size-[3.1rem]" strokeWidth={1.7} />
+                  <Icon name={data.cardIcon} className="size-7 lg:size-[3.1rem]" strokeWidth={1.7} />
                 </span>
                 <span aria-hidden="true" className="h-14 w-[0.125rem] shrink-0 self-center bg-[var(--color-gold)] lg:ml-[1.25rem] lg:h-[6.5rem]" />
                 <span className="min-w-0 text-[var(--color-white)] lg:ml-[1.44rem]">
@@ -77,7 +77,7 @@ export const CoursesSection = ({ data }: { data?: CoursesData }) => {
                     {course.title}
                   </span>
                   <span className="mt-1 block font-heading text-[0.9rem] font-medium leading-[1.35] sm:text-[1rem] lg:mt-[0.2rem] lg:whitespace-nowrap lg:text-[1.6rem] lg:leading-[2.13rem]">
-                    {course.descriptionLines.map((line) => (
+                    {course.description.split("\n").map((line) => (
                       <span key={line} className="block">
                         {line}
                       </span>

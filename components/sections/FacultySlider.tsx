@@ -41,7 +41,7 @@ export const FacultySlider = ({ data }: { data: FacultyData }) => {
               <p className="mt-0.5 font-heading text-[0.95rem] font-medium text-[var(--color-text)] lg:mt-[0.2rem] lg:text-[1.26rem] lg:leading-[1.9rem]">{person.role}</p>
               <span aria-hidden="true" className="mx-auto mt-2 block h-[0.2rem] w-16 rounded-full bg-[var(--color-gold)] lg:mt-[0.5rem] lg:h-[0.25rem] lg:w-[5.63rem]" />
               <p className="mt-2 font-heading text-[0.9rem] font-medium leading-snug text-[var(--color-text)] lg:mt-[0.55rem] lg:text-[1.31rem] lg:leading-[1.75rem]">
-                {person.focusLines.map((line) => (
+                {person.focus.split("\n").map((line) => (
                   <span key={line} className="block">
                     {line}
                   </span>
